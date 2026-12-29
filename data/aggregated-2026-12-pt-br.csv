@@ -1,0 +1,13 @@
+surface,language,collection_window,queries_attempted,queries_answered,domain,queries_citing,share_of_answered,citations
+Google AI Overview,pt-BR,2026-12,50,50,youtube.com,37,0.74,66
+Google AI Overview,pt-BR,2026-12,50,50,sebrae.com.br,18,0.36,24
+Google AI Overview,pt-BR,2026-12,50,50,gov.br,17,0.34,31
+Google AI Overview,pt-BR,2026-12,50,50,instagram.com,15,0.30,25
+Google AI Overview,pt-BR,2026-12,50,50,g1.globo.com,13,0.26,19
+Google AI Overview,pt-BR,2026-12,50,50,facebook.com,11,0.22,16
+Google AI Overview,pt-BR,2026-12,50,50,linkedin.com,1,0.02,1
+ChatGPT,pt-BR,2026-12,50,49,sebrae.com.br,18,0.37,21
+ChatGPT,pt-BR,2026-12,50,49,gov.br,11,0.22,16
+ChatGPT,pt-BR,2026-12,50,49,youtube.com,8,0.16,11
+ChatGPT,pt-BR,2026-12,50,49,g1.globo.com,5,0.10,5
+ChatGPT,pt-BR,2026-12,50,49,linkedin.com,3,0.06,3
